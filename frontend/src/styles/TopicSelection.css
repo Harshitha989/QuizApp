@@ -1,0 +1,46 @@
+.topics-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.topics-card {
+  width: 650px;
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  backdrop-filter: blur(15px);
+
+  background: rgba(255,255,255,0.15);
+}
+
+.topic-grid {
+  margin-top: 30px;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+}
+
+.topic-btn {
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 15px;
+
+  background: rgba(255,255,255,0.2);
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 18px;
+}

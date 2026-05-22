@@ -1,0 +1,13 @@
+.score-card {
+  width: 500px;
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  backdrop-filter: blur(15px);
+
+  background: rgba(255,255,255,0.15);
+}
